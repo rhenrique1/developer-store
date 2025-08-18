@@ -18,7 +18,7 @@ public class Product : BaseEntity
 
     /// <summary>
     /// Gets the product's price.
-    /// TODO: think about possible validations Must be greater than or equal to 0.
+    /// Must be greater than or equal to 0.
     /// </summary>
     public decimal Price { get; set; }
 
@@ -43,7 +43,7 @@ public class Product : BaseEntity
     /// <summary>
     /// Gets the product's rating.
     /// </summary>
-    public Rating Rating { get; set; } = new();
+    public Rating Rating { get; set; }
 
     /// <summary>
     /// Performs validation of the product entity using the ProductValidator rules.
